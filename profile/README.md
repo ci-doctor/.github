@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ci-doctor/.github/main/profile/ci-doctor-logo-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ci-doctor/.github/main/profile/ci-doctor-logo.svg" width="400" alt="ci-doctor" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ci-doctor/.github/main/profile/ci-doctor-logo-animated-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ci-doctor/.github/main/profile/ci-doctor-logo-animated.svg" width="400" alt="ci-doctor" />
 </picture>
 
 **Root-cause analysis for CI/CD.**
