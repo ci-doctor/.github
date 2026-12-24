@@ -28,7 +28,7 @@ verdict a person, a script or a coding agent can act on.
   can't change your pipeline's outcome. Only a broken setup exits `1`.
 - **Useful with no LLM**, and with any: OpenAI-compatible (self-hosted too), Anthropic,
   Azure, Bedrock, Google, Groq, Mistral, Cohere, xAI.
-- **Air-gap friendly.** No telemetry; the matcher registry can be a local copy.
+- **Air-gap friendly.** Telemetry only if you opt in; the matcher registry can be a local copy.
 - **GitHub Actions and GitLab CI**, from one provider-neutral core.
 - **For coding agents too:** `ci-doctor mcp` serves the same diagnosis over MCP.
 
